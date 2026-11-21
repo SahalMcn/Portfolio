@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { FileText, Mail, MessageSquare, Linkedin, Check } from "lucide-react";
+import { FileText, Mail, MessageSquare, Linkedin, Check, ExternalLink } from "lucide-react";
 
 export default function RecruiterBar() {
   const [visible, setVisible] = useState(false);
@@ -46,14 +46,14 @@ export default function RecruiterBar() {
               Sahal Muhammed
             </div>
             <div className="font-mono text-[10px] text-muted truncate">
-              Flutter Developer
+              Flutter Developer · Open to Relocate
             </div>
           </div>
         </div>
 
         {/* Action Buttons */}
         <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
-          {/* Download Resume */}
+          {/* View PDF Resume in New Tab */}
           <a
             href="/resume.pdf"
             target="_blank"
@@ -63,6 +63,7 @@ export default function RecruiterBar() {
             <FileText size={13} />
             <span className="hidden sm:inline">Résumé</span>
             <span className="sm:hidden">CV</span>
+            <ExternalLink size={10} className="opacity-80" />
           </a>
 
           {/* Copy Email */}
@@ -91,7 +92,7 @@ export default function RecruiterBar() {
             rel="noopener noreferrer"
             className="p-2 rounded-xl bg-bg border border-dot text-text hover:border-accent-blue/40 transition-colors"
             aria-label="WhatsApp Chat"
-            title="Chat on WhatsApp"
+            title="Chat on WhatsApp (+91 8592020391)"
           >
             <MessageSquare size={14} className="text-muted" />
           </a>

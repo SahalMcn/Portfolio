@@ -13,15 +13,17 @@ export default function About() {
       <div className="md:w-3/4 space-y-12 flex-1">
         <div className="space-y-6 font-body text-lg md:text-xl leading-relaxed text-muted max-w-3xl">
           <p>
-            Flutter Developer with hands-on experience building and deploying
-            cross-platform iOS and Android apps in Dart. Strong in state management
-            (BLoC, Riverpod, Provider), Domain-Driven Design (DDD) Clean Architecture,
-            REST API integration, Firebase, and real-time SDKs including Pusher and Agora.
+            Flutter Developer with hands-on experience building and shipping production mobile applications
+            using Flutter and Dart. Contributed to live apps on Google Play and the App Store, including products
+            with 10K+ downloads, and an international multi-service ride and logistics platform.
           </p>
           <p>
-            Contributed to commercial products published on Google Play and the App Store,
-            including international multi-service on-demand mobility platforms, community
-            fitness apps with 10K+ downloads, and edtech platforms.
+            Skilled in Figma-to-Flutter UI implementation, REST API integration, BLoC state management and
+            Domain-Driven Design (DDD) architecture, with real-time features (Pusher, Agora RTC), push notifications (FCM),
+            and global payment gateways (AZUL, PayPal, Razorpay).
+          </p>
+          <p className="text-base text-muted/90">
+            Currently based in Calicut, Kerala. Open to relocating for full-time opportunities.
           </p>
         </div>
 
@@ -39,7 +41,7 @@ export default function About() {
               6+
             </div>
             <div className="font-mono text-xs uppercase tracking-widest text-muted">
-              Apps Shipped
+              Apps Shipped & Live
             </div>
           </div>
           <div className="space-y-2">
@@ -48,8 +50,8 @@ export default function About() {
               <br />
               Kerala
             </div>
-            <div className="font-mono text-xs uppercase tracking-widest text-muted mt-2">
-              Based In
+            <div className="font-mono text-xs uppercase tracking-widest text-accent-blue mt-2 font-medium">
+              Open to Relocate
             </div>
           </div>
         </div>

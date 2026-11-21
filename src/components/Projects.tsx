@@ -6,6 +6,8 @@ interface Project {
   title: string;
   subtitle: string;
   category: "Mobile" | "Web";
+  statusBadge?: string;
+  statusColor?: string;
   link?: string;
   appStoreLink?: string;
   playStoreLink?: string;
@@ -16,10 +18,33 @@ interface Project {
 
 const projects: Project[] = [
   {
+    title: "Dkenz Shawarma",
+    subtitle:
+      "Restaurant POS / Branch App for a Saudi Arabian client. Branch-side order management application featuring dual English LTR and Arabic RTL localization with thermal bill printing.",
+    category: "Mobile",
+    statusBadge: "In Development · Saudi Arabia",
+    statusColor: "text-amber-500 border-amber-500/30 bg-amber-500/10",
+    tags: [
+      "Flutter",
+      "Localization (English LTR / Arabic RTL)",
+      "Thermal Printer",
+      "POS App",
+      "Layout Mirroring",
+      "Receipt Preview",
+    ],
+    bullets: [
+      "Building the branch-side POS app for a Saudi client; the customer app is developed separately by another developer.",
+      "Fully localized in English (LTR) and Arabic (RTL), including bidirectional layout mirroring.",
+      "Features: receive and take orders, update order status, and print bills on thermal printers with an on-screen bill preview.",
+    ],
+  },
+  {
     title: "D-Libre",
     subtitle:
-      "International on-demand mobility & logistics platform featuring cab booking with live meter & fixed fare pricing, driver bidding, and parcel delivery (Dominican Republic).",
+      "International on-demand mobility & logistics platform (Dominican Republic) featuring cab booking with live meter & fixed fare pricing, driver bidding, courier, and highway cargo delivery.",
     category: "Mobile",
+    statusBadge: "Live on Stores · Dominican Republic",
+    statusColor: "text-emerald-500 border-emerald-500/30 bg-emerald-500/10",
     link: "https://apps.apple.com/us/app/d-libre/id6812353361",
     appStoreLink: "https://apps.apple.com/us/app/d-libre/id6812353361",
     playStoreLink:
@@ -32,38 +57,40 @@ const projects: Project[] = [
       "Pusher",
       "AZUL Gateway",
       "PayPal",
-      "Background Location",
+      "Deep Linking",
       "Dynamic PDF",
     ],
     bullets: [
-      "Architected core modules for cab booking with live meter and fixed fare pricing, real-time driver-passenger bidding, motorcycle taxi, and pet taxi services.",
-      "Engineered complete parcel delivery and motorbike courier workflows with background live coordinate tracking and instant ride receipts.",
-      "Integrated Pusher real-time events for driver-rider sync, combined AZUL & PayPal payment processing, and established dynamic PDF generation/sharing.",
+      "Built features for cab booking, motorcycle taxi, parcel delivery, courier and highway cargo services.",
+      "Integrated Pusher real-time events, AZUL and PayPal payments, deep linking and PDF generation/sharing.",
     ],
     featured: true,
   },
   {
     title: "Action Club",
     subtitle:
-      "Community fitness platform with regional multi-language localization (10K+ Downloads · 4.4★ on Google Play & App Store).",
+      "Community fitness platform with multi-language localization (10K+ Downloads · 4.4★ on Google Play & App Store).",
     category: "Mobile",
+    statusBadge: "10K+ Downloads · 4.4★",
+    statusColor: "text-accent-blue border-accent-blue/30 bg-accent-blue/10",
     link: "https://play.google.com/store/apps/details?id=com.actionclub.android&hl=en",
     appStoreLink:
       "https://apps.apple.com/in/app/actionclub-get-things-done/id6747101011",
     playStoreLink:
       "https://play.google.com/store/apps/details?id=com.actionclub.android&hl=en",
-    tags: ["Flutter", "FCM", "Localization", "Provider"],
+    tags: ["Flutter", "FCM", "Localization (4 Languages)", "Provider"],
     bullets: [
-      "Migrated mission-critical push notification infrastructure from OneSignal to pure Firebase Cloud Messaging (FCM), optimizing delivery speed and payload control.",
-      "Implemented clean dynamic multi-language localization supporting 4 international languages, enhancing regional accessibility.",
-      "Refactored UI components and centralized application state management as commercial product requirements scaled.",
+      "Migrated push notifications from OneSignal to Firebase Cloud Messaging (FCM).",
+      "Implemented localization in 4 languages and refactored UI and state management.",
     ],
   },
   {
     title: "Imprints Academy",
     subtitle:
-      "EdTech learning platform with payment processing and fluid UX transitions (5K+ Downloads · 4.9★ on Google Play & App Store).",
+      "Learning management application with payment verification and fluid UX transitions (5K+ Downloads · 4.9★ on Google Play & App Store).",
     category: "Mobile",
+    statusBadge: "5K+ Downloads · 4.9★",
+    statusColor: "text-accent-blue border-accent-blue/30 bg-accent-blue/10",
     link: "https://play.google.com/store/apps/details?id=com.imprintsacademy.mocktest&hl=en",
     appStoreLink:
       "https://apps.apple.com/in/app/imprints-academy/id6502551632",
@@ -71,51 +98,39 @@ const projects: Project[] = [
       "https://play.google.com/store/apps/details?id=com.imprintsacademy.mocktest&hl=en",
     tags: ["Flutter", "REST APIs", "FCM", "Razorpay", "Skeletonizer"],
     bullets: [
-      "Integrated targeted FCM push notification flows and engineered polished UI transitions utilizing Skeletonizer shimmer loading states for improved perceived performance.",
-      "Diagnosed and corrected payment verification edge cases by redesigning API response handlers and gateway verification pipelines.",
+      "Added FCM push notifications and Skeletonizer shimmer loading states to improve perceived performance.",
+      "Fixed payment verification edge cases by redesigning API response handling.",
     ],
   },
   {
     title: "Foodmine",
     subtitle:
-      "Synchronized multi-app food & grocery ecosystem: Customer App, Vendor App, and Delivery Partner App.",
+      "Food & grocery delivery product comprising 3 synchronized applications: Customer App, Vendor App, and Delivery Partner App.",
     category: "Mobile",
     tags: ["Flutter Multi-App", "Pusher", "FCM", "Geolocation", "REST APIs"],
     bullets: [
-      "Engineered an ecosystem consisting of 3 distinct applications supporting restaurant dishes, fresh groceries, and flexible fulfillment (dine-in, pickup, delivery).",
-      "Implemented WebSocket updates via Pusher, FCM notifications, and background location services for live driver tracking.",
+      "Built Flutter UI and features across the apps, including Pusher live updates, FCM notifications and live driver tracking.",
     ],
   },
   {
     title: "Stethzcope",
     subtitle:
-      "HIPAA-compliant telemedicine platform with low-latency audio/video consultation.",
+      "Telemedicine app featuring low-latency audio and video consultation calls powered by Agora RTC SDK.",
     category: "Mobile",
-    tags: ["Flutter", "Agora WebRTC", "REST APIs", "Video & Audio Calling"],
+    tags: ["Flutter", "Agora SDK", "REST APIs", "Video & Audio Calling"],
     bullets: [
-      "Reworked and upgraded legacy Agora RTC SDK implementation, successfully restoring stable low-latency audio and video consultation calls between physicians and patients.",
+      "Reworked a legacy Agora RTC integration to restore stable audio and video consultation calls.",
     ],
   },
   {
-    title: "Solo Gadget Mart",
+    title: "Personal Projects",
     subtitle:
-      "Full-stack e-commerce platform with real-time operations and admin controls.",
+      "Solo Gadget Mart (Next.js, Supabase, Razorpay) & Lume Jewellery (Flutter Web, Firebase).",
     category: "Web",
     link: "https://sologadgetmart.vercel.app/",
-    tags: ["Next.js", "Supabase", "Razorpay", "WebSockets"],
+    tags: ["Next.js", "Supabase", "Flutter Web", "Firebase", "Razorpay"],
     bullets: [
-      "Built a full-stack e-commerce web platform with admin dashboard, real-time WebSocket order notifications, Razorpay checkout, and shared cart sync.",
-    ],
-  },
-  {
-    title: "Lume Jewellery",
-    subtitle:
-      "Responsive Flutter Web e-commerce portal with concurrent inventory management.",
-    category: "Web",
-    link: "https://lumebyesandes.web.app/",
-    tags: ["Flutter Web", "Cloud Firestore", "Provider", "Razorpay"],
-    bullets: [
-      "Developed a responsive Flutter Web e-commerce portal with transactional Cloud Firestore inventory management and seamless online payments.",
+      "Built full-stack and Flutter Web e-commerce platforms with admin dashboard, real-time order alerts and payment checkout.",
     ],
   },
 ];
@@ -147,7 +162,9 @@ export default function Projects() {
                     {"// Featured Production App"}
                   </span>
                   <span className="font-mono text-xs text-muted">·</span>
-                  <span className="font-mono text-xs text-muted">Dominican Republic</span>
+                  <span className="font-mono text-xs text-emerald-500 font-medium">
+                    Dominican Republic · Live on Stores
+                  </span>
                 </div>
 
                 <h3 className="font-display font-bold text-2xl sm:text-3xl text-text group-hover:text-accent-blue transition-colors">
@@ -258,9 +275,16 @@ export default function Projects() {
                       )}
                     </div>
 
-                    <span className="font-mono text-[11px] uppercase tracking-wider px-2 py-0.5 rounded bg-bg border border-dot text-muted shrink-0">
-                      {project.category}
-                    </span>
+                    <div className="flex items-center gap-1.5 shrink-0">
+                      {project.statusBadge && (
+                        <span className={`font-mono text-[10px] px-2 py-0.5 rounded border ${project.statusColor || "border-dot text-muted"}`}>
+                          {project.statusBadge}
+                        </span>
+                      )}
+                      <span className="font-mono text-[11px] uppercase tracking-wider px-2 py-0.5 rounded bg-bg border border-dot text-muted shrink-0">
+                        {project.category}
+                      </span>
+                    </div>
                   </div>
 
                   <p className="font-body text-xs sm:text-sm text-muted mt-2 leading-relaxed">
@@ -299,7 +323,7 @@ export default function Projects() {
                           rel="noopener noreferrer"
                           className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-bg border border-dot font-mono text-[11px] text-text hover:text-accent-blue hover:border-accent-blue/40 transition-colors"
                         >
-                          <span>Live Web App</span>
+                          <span>Live Demo / Web</span>
                           <ExternalLink size={10} />
                         </Link>
                       )}

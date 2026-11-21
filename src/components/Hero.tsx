@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useState, useRef } from "react";
-import { ArrowDown } from "lucide-react";
+import { ArrowDown, FileText, ExternalLink } from "lucide-react";
+import Link from "next/link";
 
 export default function Hero() {
   const [mousePos, setMousePos] = useState({ x: 0, y: 0 });
@@ -58,10 +59,17 @@ export default function Hero() {
         {/* Left Side: Text Content (55%) */}
         <div className="w-full lg:w-[55%] space-y-8 z-10">
           <div className="space-y-4">
-            <p className="font-mono text-sm text-accent-blue tracking-wider uppercase font-semibold">
-              Flutter Developer · Mobile Application Developer
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="font-mono text-sm text-accent-blue tracking-wider uppercase font-semibold">
+                Flutter Developer · Mobile Application Developer
+              </span>
+              <span className="font-mono text-xs px-2.5 py-0.5 rounded-full bg-accent-blue/10 border border-accent-blue/30 text-accent-blue">
+                Open to Relocate
+              </span>
+            </div>
+            <p className="font-mono text-text text-base">
+              Sahal Muhammed C N <span className="text-muted">· Calicut, Kerala, India</span>
             </p>
-            <p className="font-mono text-text text-base">Sahal Muhammed C N</p>
 
             <h1 className="font-display font-bold text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-[1.1] tracking-tight text-text">
               Building scalable <br className="hidden md:block" />
@@ -101,24 +109,37 @@ export default function Hero() {
           </div>
 
           <p className="font-body text-base md:text-lg text-muted max-w-xl leading-relaxed">
-            Hands-on mobile engineer shipping production Flutter apps to Google Play and the App Store.
-            Specialized in BLoC state management, Domain-Driven Design (DDD), Agora RTC audio/video streaming,
-            Pusher real-time events, and global payment flows (AZUL & PayPal).
+            Hands-on mobile engineer shipping production Flutter apps to Google Play and the App Store with 10K+ downloads.
+            Experienced in BLoC, Domain-Driven Design (DDD), Pusher real-time WebSockets, Agora RTC audio/video streaming,
+            and international payment gateways (AZUL, PayPal, Razorpay).
           </p>
 
-          <div className="flex flex-wrap items-center gap-4 pt-2">
+          <div className="flex flex-wrap items-center gap-3 pt-2">
+            {/* Direct PDF View (Opens native PDF in new tab) */}
             <a
               href="/resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              className="px-8 py-3 bg-accent-blue text-white font-body font-medium rounded-lg hover:bg-accent-blue/90 transition-all shadow-sm hover:shadow focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-bg focus-visible:ring-accent-blue"
+              className="inline-flex items-center gap-2 px-7 py-3 bg-accent-blue text-white font-body font-medium rounded-lg hover:bg-accent-blue/90 transition-all shadow-sm hover:shadow focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-bg focus-visible:ring-accent-blue"
             >
-              View Résumé
+              <FileText size={18} />
+              <span>View Résumé (PDF)</span>
+              <ExternalLink size={14} className="opacity-80" />
             </a>
+
+            {/* Web Version Link */}
+            <Link
+              href="/resume"
+              className="inline-flex items-center gap-1.5 px-6 py-3 bg-card border border-dot text-text font-body font-medium rounded-lg hover:border-accent-blue/50 hover:text-accent-blue transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-blue"
+            >
+              <span>Web Version</span>
+            </Link>
+
+            {/* Contact Button */}
             <a
               href="#contact"
               onClick={(e) => handleSmoothScroll(e, "#contact")}
-              className="px-8 py-3 bg-transparent border border-muted text-text font-body font-medium rounded-lg hover:bg-card hover:border-text transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-bg focus-visible:ring-accent-blue"
+              className="px-6 py-3 bg-transparent border border-muted text-text font-body font-medium rounded-lg hover:bg-card hover:border-text transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-blue"
             >
               Get in Touch
             </a>
@@ -183,7 +204,13 @@ export default function Hero() {
               </div>
               <div className="pl-4 mt-1">
                 <span className="text-text">basedIn = </span>
-                <span className="text-text">{"'Calicut, Kerala'"}</span>
+                <span className="text-accent-yellow">{"'Calicut, Kerala'"}</span>
+                <span className="text-text">; </span>
+                <span className="text-muted">{"// open to relocate"}</span>
+              </div>
+              <div className="pl-4 mt-1">
+                <span className="text-text">role = </span>
+                <span className="text-text">{"'Associate Software Engineer @ Lilac Infotech'"}</span>
                 <span className="text-text">;</span>
               </div>
               <div className="pl-4 mt-2">
@@ -192,6 +219,8 @@ export default function Hero() {
               <div className="pl-4">
                 <span className="text-text">core = [</span>
                 <span className="text-accent-blue">{"'Flutter'"}</span>
+                <span className="text-text">, </span>
+                <span className="text-accent-blue">{"'Dart'"}</span>
                 <span className="text-text">, </span>
                 <span className="text-accent-blue">{"'BLoC'"}</span>
                 <span className="text-text">, </span>
@@ -220,7 +249,7 @@ export default function Hero() {
                 <span className="text-accent-blue">void</span>{" "}
                 <span className="text-text">deploy() =&gt; </span>
                 <span className="text-accent-blue">print</span>
-                <span className="text-text">({"\"10K+ active downloads\""});</span>
+                <span className="text-text">({"\"10K+ downloads · Live on Stores\""});</span>
               </div>
               <div>
                 <span className="text-text">{"}"}</span>

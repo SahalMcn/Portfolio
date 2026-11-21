@@ -1,14 +1,17 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { Github, Linkedin, Menu, X } from "lucide-react";
+import { Github, Linkedin, Menu, X, FileText } from "lucide-react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import ThemeToggle from "@/components/ThemeToggle";
 
 const navLinks = [
   { name: "about", href: "#about" },
   { name: "experience", href: "#experience" },
   { name: "projects", href: "#projects" },
+  { name: "skills", href: "#skills" },
+  { name: "resume", href: "/resume", isPage: true },
   { name: "contact", href: "#contact" },
 ];
 
@@ -16,6 +19,8 @@ export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [hidden, setHidden] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const pathname = usePathname();
+  const isHomePage = pathname === "/";
 
   useEffect(() => {
     let lastScrollY = window.scrollY;
@@ -38,21 +43,29 @@ export default function Navbar() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const handleSmoothScroll = (
+  const handleLinkClick = (
     e: React.MouseEvent<HTMLAnchorElement>,
     href: string,
+    isPage?: boolean
   ) => {
-    e.preventDefault();
     setMobileMenuOpen(false);
 
-    if (href === "body") {
-      window.scrollTo({ top: 0, behavior: "smooth" });
+    if (isPage) return; // Standard page navigation
+
+    if (href === "body" || href === "#") {
+      if (isHomePage) {
+        e.preventDefault();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
       return;
     }
 
-    const element = document.querySelector(href);
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth" });
+    if (isHomePage && href.startsWith("#")) {
+      e.preventDefault();
+      const element = document.querySelector(href);
+      if (element) {
+        element.scrollIntoView({ behavior: "smooth" });
+      }
     }
   };
 
@@ -70,8 +83,8 @@ export default function Navbar() {
         <div className="max-w-7xl mx-auto px-6 h-16 md:h-20 flex items-center justify-between">
           {/* Logo */}
           <Link
-            href="#"
-            onClick={(e) => handleSmoothScroll(e, "body")}
+            href="/"
+            onClick={(e) => handleLinkClick(e, "body")}
             className="font-mono text-lg font-medium lowercase tracking-wide flex items-center focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-blue rounded px-2 -ml-2"
           >
             <span className="text-accent-blue mr-2">&gt;</span>
@@ -81,16 +94,29 @@ export default function Navbar() {
           {/* Desktop Nav */}
           <div className="hidden md:flex items-center space-x-8">
             <div className="flex items-center space-x-6">
-              {navLinks.map((link) => (
-                <Link
-                  key={link.name}
-                  href={link.href}
-                  onClick={(e) => handleSmoothScroll(e, link.href)}
-                  className="font-mono text-sm lowercase tracking-widest text-muted hover:text-text transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-blue rounded px-3 py-2"
-                >
-                  {link.name}
-                </Link>
-              ))}
+              {navLinks.map((link) => {
+                const targetHref = link.isPage
+                  ? link.href
+                  : isHomePage
+                  ? link.href
+                  : `/${link.href}`;
+
+                return (
+                  <Link
+                    key={link.name}
+                    href={targetHref}
+                    onClick={(e) => handleLinkClick(e, link.href, link.isPage)}
+                    className={`font-mono text-sm lowercase tracking-widest transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-blue rounded px-3 py-2 ${
+                      link.isPage
+                        ? "text-accent-blue font-semibold hover:text-accent-blue/80 flex items-center gap-1.5"
+                        : "text-muted hover:text-text"
+                    }`}
+                  >
+                    {link.isPage && <FileText size={14} />}
+                    {link.name}
+                  </Link>
+                );
+              })}
             </div>
 
             <div className="h-6 w-px bg-dot" />
@@ -141,8 +167,8 @@ export default function Navbar() {
         <div className="fixed inset-0 z-50 md:hidden flex flex-col bg-card bg-dot-pattern">
           <div className="px-6 h-16 md:h-20 flex items-center justify-between border-b border-dot bg-card/90 backdrop-blur-sm">
             <Link
-              href="#"
-              onClick={(e) => handleSmoothScroll(e, "body")}
+              href="/"
+              onClick={(e) => handleLinkClick(e, "body")}
               className="font-mono text-lg font-medium lowercase tracking-wide flex items-center focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-blue rounded px-2 -ml-2"
             >
               <span className="text-accent-blue mr-2">&gt;</span>
@@ -158,17 +184,27 @@ export default function Navbar() {
           </div>
 
           <div className="flex-1 overflow-y-auto px-8 py-12 flex flex-col space-y-8 bg-card/70">
+            {navLinks.map((link) => {
+              const targetHref = link.isPage
+                ? link.href
+                : isHomePage
+                ? link.href
+                : `/${link.href}`;
 
-            {navLinks.map((link) => (
-              <Link
-                key={link.name}
-                href={link.href}
-                onClick={(e) => handleSmoothScroll(e, link.href)}
-                className="font-mono text-2xl lowercase tracking-widest text-text focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-blue rounded py-2 inline-block w-fit"
-              >
-                {link.name}
-              </Link>
-            ))}
+              return (
+                <Link
+                  key={link.name}
+                  href={targetHref}
+                  onClick={(e) => handleLinkClick(e, link.href, link.isPage)}
+                  className={`font-mono text-2xl lowercase tracking-widest focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-blue rounded py-2 inline-flex items-center gap-2.5 w-fit ${
+                    link.isPage ? "text-accent-blue font-semibold" : "text-text"
+                  }`}
+                >
+                  {link.isPage && <FileText size={20} />}
+                  {link.name}
+                </Link>
+              );
+            })}
 
             <div className="pt-8 flex space-x-6 border-t border-dot">
               <a

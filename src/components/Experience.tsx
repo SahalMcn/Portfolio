@@ -1,45 +1,9 @@
-"use client";
-
-import { useEffect, useRef, useState } from "react";
-
-function useInView({ threshold = 0.1, triggerOnce = true } = {}) {
-  const ref = useRef<HTMLDivElement>(null);
-  const [isInView, setIsInView] = useState(false);
-
-  useEffect(() => {
-    const element = ref.current;
-    if (!element) return;
-
-    const mediaQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
-    if (mediaQuery.matches) {
-      setIsInView(true);
-      return;
-    }
-
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setIsInView(true);
-          if (triggerOnce) observer.unobserve(element);
-        }
-      },
-      { threshold }
-    );
-
-    observer.observe(element);
-    return () => {
-      if (element) observer.unobserve(element);
-    };
-  }, [threshold, triggerOnce]);
-
-  return { ref, isInView };
-}
-
 interface ExperienceData {
   role: string;
   company: string;
   date: string;
   location: string;
+  companyOverview?: string;
   techStack: string[];
   points: string[];
 }
@@ -48,8 +12,9 @@ const experiences: ExperienceData[] = [
   {
     role: "Associate Software Engineer",
     company: "Lilac Infotech",
-    date: "02/2026 – Present",
-    location: "Calicut, Kerala",
+    date: "Feb 2026 – Present",
+    location: "Calicut, Kerala, India",
+    companyOverview: "Software company delivering Flutter mobile applications for international clients.",
     techStack: [
       "Flutter",
       "Dart",
@@ -60,36 +25,40 @@ const experiences: ExperienceData[] = [
       "AZUL",
       "PayPal",
       "FCM",
+      "Firebase Crashlytics",
     ],
     points: [
-      "Architect clean UI from Figma designs, integrate REST APIs, and manage complex asynchronous state using BLoC and Domain-Driven Design (DDD) architecture.",
-      "Integrate Pusher for real-time live events, Agora for interactive audio/video calling, and AZUL & PayPal payment flows.",
-      "Migrated push notifications from OneSignal to pure Firebase Cloud Messaging (FCM) for a live application with 10K+ downloads.",
-      "Diagnose production exceptions via Firebase Crashlytics, boost runtime performance, and collaborate with backend engineers on CI/CD workflows.",
+      "Build and maintain features across multiple production Flutter applications for international clients.",
+      "Convert Figma designs into Flutter UI, integrate REST APIs and manage state with BLoC in a DDD-based codebase.",
+      "Integrated Pusher for real-time events, Agora for audio/video calling, and AZUL and PayPal payment flows.",
+      "Migrated push notifications from OneSignal to Firebase Cloud Messaging for a live app with 10K+ downloads.",
+      "Refactored UI and business logic, diagnosed production exceptions with Firebase Crashlytics and improved runtime performance.",
+      "Worked with team leads and backend engineers to deliver feature updates.",
     ],
   },
   {
     role: "Flutter Developer Intern",
     company: "Tomercon Developers",
-    date: "04/2025 – 09/2025",
+    date: "Apr 2025 – Sep 2025",
     location: "Kerala, India",
     techStack: [
       "Flutter",
       "Dart",
       "Provider",
+      "BLoC",
       "REST APIs",
       "Firebase Auth",
       "Cloud Firestore",
     ],
     points: [
-      "Built modular Flutter screens, integrated RESTful endpoints, and configured secure authentication using Firebase & Cloud Firestore.",
-      "Utilized Provider pattern while collaborating with senior engineers on rapid feature releases, performance tuning, and production bug fixes.",
+      "Built modular Flutter screens, integrated REST APIs and implemented authentication with Firebase Auth and Cloud Firestore.",
+      "Used Provider and BLoC while working with senior engineers on feature releases, performance tuning, and bug fixes.",
     ],
   },
   {
     role: "Flutter Developer Trainee",
     company: "Haris & Co. Academy (HACA)",
-    date: "07/2024 – 12/2024",
+    date: "Jul 2024 – Dec 2024",
     location: "Calicut, Kerala",
     techStack: [
       "Flutter",
@@ -99,22 +68,15 @@ const experiences: ExperienceData[] = [
       "UI Architecture",
     ],
     points: [
-      "Completed an intensive 6-month Flutter/Dart training program covering mobile development fundamentals.",
-      "Designed and built a Student Management System as final capstone project covering CRUD operations, local/remote data handling, and UI architecture.",
+      "Completed an intensive six-month Flutter and Dart program covering core mobile architecture and application design.",
+      "Delivered a Student Management System as the final capstone project covering CRUD operations, local/remote data handling, and state management.",
     ],
   },
 ];
 
-function ExperienceItem({ exp, index }: { exp: ExperienceData; index: number }) {
-  const { ref, isInView } = useInView();
-
+function ExperienceItem({ exp }: { exp: ExperienceData }) {
   return (
-    <div
-      ref={ref}
-      className={`relative pl-8 md:pl-10 pb-12 last:pb-0 transition-all duration-700 ease-out delay-[${index * 150}ms] ${
-        isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
-      }`}
-    >
+    <div className="relative pl-8 md:pl-10 pb-12 last:pb-0">
       {/* Sleek Timeline Dot */}
       <div className="absolute left-[-5px] top-2 w-3 h-3 bg-accent-blue rounded-full shadow-[0_0_0_4px_var(--bg)] z-10" />
 
@@ -134,6 +96,11 @@ function ExperienceItem({ exp, index }: { exp: ExperienceData; index: number }) 
               </>
             )}
           </div>
+          {exp.companyOverview && (
+            <p className="font-body text-xs sm:text-sm text-muted italic mt-1">
+              {exp.companyOverview}
+            </p>
+          )}
         </div>
 
         {/* Tech Badges */}
@@ -177,7 +144,7 @@ export default function Experience() {
       <div className="md:w-3/4 flex-1">
         <div className="relative border-l border-dot ml-2 md:ml-0">
           {experiences.map((exp, index) => (
-            <ExperienceItem key={index} exp={exp} index={index} />
+            <ExperienceItem key={index} exp={exp} />
           ))}
         </div>
       </div>

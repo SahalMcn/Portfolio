@@ -1,43 +1,62 @@
 const categories = [
   {
     label: "// Mobile Development",
-    skills: ["Flutter", "Dart", "iOS & Android", "Figma-to-Flutter UI", "Bloc", "Provider", "Riverpod"],
+    skills: ["Flutter", "Dart", "Figma-to-Flutter UI", "iOS & Android"],
+  },
+  {
+    label: "// State Management",
+    skills: ["BLoC", "Provider", "Riverpod"],
   },
   {
     label: "// Architecture & Design Patterns",
     skills: [
       "Domain-Driven Design (DDD)",
       "Clean Architecture",
+      "Reusable UI Patterns",
       "Repository Pattern",
-      "State Management",
-      "Reusable UI Component Architecture",
     ],
   },
   {
     label: "// Backend, APIs & Real-Time",
     skills: [
       "REST APIs",
+      "JSON",
       "Pusher (WebSockets)",
-      "Agora RTC (Video & Audio)",
+      "Agora SDK (Video & Audio)",
       "Firebase Cloud Messaging (FCM)",
-      "Firebase Auth & Firestore",
+      "Firebase Auth",
+      "Cloud Firestore",
+    ],
+  },
+  {
+    label: "// Payment Gateways",
+    skills: [
       "AZUL Gateway",
       "PayPal",
       "Razorpay",
     ],
   },
   {
-    label: "// Tooling, Mobile Features & Testing",
+    label: "// Mobile Features & Integrations",
     skills: [
-      "Git & GitHub",
-      "CI/CD Workflows",
-      "Background Location",
-      "Dynamic PDF Generation",
-      "Multi-Language Localization",
+      "Localization (English LTR / Arabic RTL)",
+      "Thermal Printer Integration",
       "Deep Linking",
-      "Firebase Crashlytics",
+      "Background Location Tracking",
+      "Dynamic PDF Generation/Sharing",
       "Skeletonizer Shimmer",
+      "Firebase Crashlytics",
+    ],
+  },
+  {
+    label: "// Tools & Workflow",
+    skills: [
+      "Git",
+      "GitHub",
       "Postman",
+      "CI/CD Collaboration",
+      "VS Code",
+      "Android Studio",
     ],
   },
 ];

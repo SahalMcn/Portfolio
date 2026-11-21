@@ -6,6 +6,7 @@ import Skills from "@/components/Skills";
 import Education from "@/components/Education";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import RecruiterBar from "@/components/RecruiterBar";
 
 export default function Home() {
   return (
@@ -25,6 +26,8 @@ export default function Home() {
       <Contact />
 
       <Footer />
+
+      <RecruiterBar />
     </main>
   );
 }

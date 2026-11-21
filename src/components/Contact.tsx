@@ -11,9 +11,12 @@ export default function Contact() {
       </div>
 
       <div className="md:w-3/4 flex-1">
-        <h3 className="font-display font-bold text-4xl sm:text-5xl md:text-6xl text-text mb-12 tracking-tight">
+        <h3 className="font-display font-bold text-4xl sm:text-5xl md:text-6xl text-text mb-6 tracking-tight">
           Let&apos;s build something.
         </h3>
+        <p className="font-body text-base sm:text-lg text-muted mb-10 max-w-xl">
+          Interested in working together or hiring for a Flutter role? I am actively available and open to relocate.
+        </p>
 
         <ul className="space-y-6 font-body text-xl md:text-2xl text-text list-none">
           <li>
@@ -42,8 +45,18 @@ export default function Contact() {
               linkedin.com/in/sahalmuhammedcn
             </a>
           </li>
+          <li>
+            <a
+              href="https://sahaldeveloper.vercel.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block hover:text-accent-blue hover:underline decoration-accent-blue underline-offset-8 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-blue rounded-sm"
+            >
+              sahaldeveloper.vercel.app
+            </a>
+          </li>
           <li className="text-muted cursor-default text-lg md:text-xl pt-2">
-            Calicut, Kerala, India
+            Calicut, Kerala, India <span className="text-accent-blue font-mono text-sm">(Open to Relocate)</span>
           </li>
         </ul>
       </div>

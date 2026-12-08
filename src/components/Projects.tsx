@@ -28,20 +28,20 @@ const projects: Project[] = [
       "Flutter",
       "Localization (English LTR / Arabic RTL)",
       "Thermal Printer",
-      "POS App",
-      "Layout Mirroring",
-      "Receipt Preview",
+      "Unit Tests",
+      "Patrol E2E",
     ],
     bullets: [
       "Building the branch-side POS app for a Saudi client; the customer app is developed separately by another developer.",
-      "Fully localized in English (LTR) and Arabic (RTL), including bidirectional layout mirroring.",
+      "Fully localized in English (LTR) and Arabic (RTL), including layout mirroring.",
       "Features: receive and take orders, update order status, and print bills on thermal printers with an on-screen bill preview.",
+      "Wrote unit tests and Patrol end-to-end tests for the app.",
     ],
   },
   {
     title: "D-Libre",
     subtitle:
-      "International on-demand mobility & logistics platform (Dominican Republic) featuring cab booking with live meter & fixed fare pricing, driver bidding, courier, and highway cargo delivery.",
+      "International on-demand mobility & logistics platform (Dominican Republic) featuring cab booking, motorcycle taxi, parcel delivery, courier, and highway cargo delivery.",
     category: "Mobile",
     statusBadge: "Live on Stores · Dominican Republic",
     statusColor: "text-emerald-500 border-emerald-500/30 bg-emerald-500/10",
@@ -55,7 +55,7 @@ const projects: Project[] = [
       "BLoC",
       "DDD Architecture",
       "Pusher",
-      "AZUL Gateway",
+      "AZUL",
       "PayPal",
       "Deep Linking",
       "Dynamic PDF",
@@ -98,7 +98,7 @@ const projects: Project[] = [
       "https://play.google.com/store/apps/details?id=com.imprintsacademy.mocktest&hl=en",
     tags: ["Flutter", "REST APIs", "FCM", "Razorpay", "Skeletonizer"],
     bullets: [
-      "Added FCM push notifications and Skeletonizer shimmer loading states to improve perceived performance.",
+      "Added FCM push notifications and shimmer loading states to improve perceived performance.",
       "Fixed payment verification edge cases by redesigning API response handling.",
     ],
   },
@@ -123,14 +123,29 @@ const projects: Project[] = [
     ],
   },
   {
-    title: "Personal Projects",
+    title: "Solo Gadget Mart",
     subtitle:
-      "Solo Gadget Mart (Next.js, Supabase, Razorpay) & Lume Jewellery (Flutter Web, Firebase).",
+      "Full-stack e-commerce platform with admin dashboard, real-time order alerts, and Razorpay checkout.",
     category: "Web",
+    statusBadge: "Personal Project",
+    statusColor: "border-dot text-muted",
     link: "https://sologadgetmart.vercel.app/",
-    tags: ["Next.js", "Supabase", "Flutter Web", "Firebase", "Razorpay"],
+    tags: ["Next.js", "Supabase", "Razorpay", "WebSockets"],
     bullets: [
-      "Built full-stack and Flutter Web e-commerce platforms with admin dashboard, real-time order alerts and payment checkout.",
+      "Built a full-stack store with an admin dashboard, WebSocket-based order alerts, shared cart state and Razorpay checkout.",
+    ],
+  },
+  {
+    title: "Lume Jewellery",
+    subtitle:
+      "Flutter Web e-commerce application with Firestore-based inventory transaction handling and Razorpay.",
+    category: "Web",
+    statusBadge: "Personal Project",
+    statusColor: "border-dot text-muted",
+    link: "https://lumebyesandes.web.app/",
+    tags: ["Flutter Web", "Firebase", "Provider", "Razorpay"],
+    bullets: [
+      "Built a checkout flow with Firestore-based inventory transaction handling.",
     ],
   },
 ];

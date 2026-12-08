@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Image from "next/image";
 import { FileText, Mail, MessageSquare, Linkedin, Check, ExternalLink } from "lucide-react";
 
 export default function RecruiterBar() {
@@ -38,15 +39,21 @@ export default function RecruiterBar() {
       <div className="bg-card/95 backdrop-blur-md border border-dot rounded-2xl p-2.5 sm:p-3 shadow-xl flex items-center justify-between gap-2 sm:gap-3">
         {/* Candidate Info */}
         <div className="flex items-center gap-2.5 pl-1 sm:pl-2 min-w-0">
-          <div className="w-8 h-8 rounded-full bg-accent-blue/15 text-accent-blue font-mono font-bold text-xs flex items-center justify-center shrink-0 border border-accent-blue/30">
-            SM
+          <div className="relative w-8 h-8 rounded-full overflow-hidden shrink-0 border border-accent-blue/30 bg-bg">
+            <Image
+              src="/profile.jpg"
+              alt="Sahal Muhammed"
+              fill
+              className="object-cover object-top"
+              sizes="32px"
+            />
           </div>
           <div className="min-w-0 hidden xs:block">
             <div className="font-display font-semibold text-xs sm:text-sm text-text truncate">
               Sahal Muhammed
             </div>
             <div className="font-mono text-[10px] text-muted truncate">
-              Flutter Developer · Open to Relocate
+              Software Engineer · Open to Relocate
             </div>
           </div>
         </div>
@@ -55,7 +62,7 @@ export default function RecruiterBar() {
         <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
           {/* View PDF Resume in New Tab */}
           <a
-            href="/resume.pdf"
+            href="/Sahal_Muhammed_IT_Software_Engineer.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-accent-blue text-white font-body text-xs font-medium hover:bg-accent-blue/90 transition-colors shadow-sm"

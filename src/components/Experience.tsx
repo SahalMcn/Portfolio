@@ -14,7 +14,7 @@ const experiences: ExperienceData[] = [
     company: "Lilac Infotech",
     date: "Feb 2026 – Present",
     location: "Calicut, Kerala, India",
-    companyOverview: "Software company delivering Flutter mobile applications for international clients.",
+    companyOverview: "Software company delivering mobile applications for international clients.",
     techStack: [
       "Flutter",
       "Dart",
@@ -28,19 +28,19 @@ const experiences: ExperienceData[] = [
       "Firebase Crashlytics",
     ],
     points: [
-      "Build and maintain features across multiple production Flutter applications for international clients.",
+      "Assigned ownership of individual client apps, taking over codebases from previous developers and continuing feature work, fixes and releases.",
       "Convert Figma designs into Flutter UI, integrate REST APIs and manage state with BLoC in a DDD-based codebase.",
       "Integrated Pusher for real-time events, Agora for audio/video calling, and AZUL and PayPal payment flows.",
       "Migrated push notifications from OneSignal to Firebase Cloud Messaging for a live app with 10K+ downloads.",
-      "Refactored UI and business logic, diagnosed production exceptions with Firebase Crashlytics and improved runtime performance.",
-      "Worked with team leads and backend engineers to deliver feature updates.",
+      "Diagnosed production exceptions with Firebase Crashlytics, fixed bugs, refactored UI and business logic, and improved runtime performance.",
+      "Worked with team leads and backend engineers to deliver feature updates and resolve application issues.",
     ],
   },
   {
     role: "Flutter Developer Intern",
     company: "Tomercon Developers",
     date: "Apr 2025 – Sep 2025",
-    location: "Kerala, India",
+    location: "Calicut, Kerala, India",
     techStack: [
       "Flutter",
       "Dart",
@@ -52,14 +52,14 @@ const experiences: ExperienceData[] = [
     ],
     points: [
       "Built modular Flutter screens, integrated REST APIs and implemented authentication with Firebase Auth and Cloud Firestore.",
-      "Used Provider and BLoC while working with senior engineers on feature releases, performance tuning, and bug fixes.",
+      "Used Provider and BLoC while working with senior engineers on feature releases and bug fixes.",
     ],
   },
   {
     role: "Flutter Developer Trainee",
     company: "Haris & Co. Academy (HACA)",
     date: "Jul 2024 – Dec 2024",
-    location: "Calicut, Kerala",
+    location: "Calicut, Kerala, India",
     techStack: [
       "Flutter",
       "Dart",
@@ -68,8 +68,7 @@ const experiences: ExperienceData[] = [
       "UI Architecture",
     ],
     points: [
-      "Completed an intensive six-month Flutter and Dart program covering core mobile architecture and application design.",
-      "Delivered a Student Management System as the final capstone project covering CRUD operations, local/remote data handling, and state management.",
+      "Completed a six-month Flutter and Dart program and delivered a Student Management System as the final project.",
     ],
   },
 ];

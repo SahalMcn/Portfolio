@@ -4,13 +4,13 @@ import Navbar from "@/components/Navbar";
 import { ThemeProvider } from "@/components/ThemeProvider";
 
 export const metadata: Metadata = {
-  title: "Sahal Muhammed C N — Flutter Developer | Mobile Application Developer",
+  title: "Sahal Muhammed C N — Software Engineer | Full-Stack & Mobile Developer",
   description:
-    "Flutter Developer with hands-on experience building and shipping production mobile applications on Google Play and App Store with 10K+ downloads. Specialized in BLoC, DDD, Pusher, Agora RTC, and international payment systems. Open to relocate.",
+    "Software developer with over a year of experience shipping production mobile and full-stack applications in Flutter, Dart, Firebase, and Next.js/Supabase. Open to relocate.",
   openGraph: {
-    title: "Sahal Muhammed C N — Flutter Developer | Mobile Application Developer",
+    title: "Sahal Muhammed C N — Software Engineer | Full-Stack & Mobile Developer",
     description:
-      "Flutter Developer with hands-on experience building and shipping production mobile applications on Google Play and App Store with 10K+ downloads. Open to relocate.",
+      "Software developer with over a year of experience shipping production mobile and full-stack applications in Flutter, Dart, Firebase, and Next.js/Supabase. Open to relocate.",
     url: "https://sahaldeveloper.vercel.app",
     siteName: "Sahal Muhammed C N Portfolio",
     locale: "en_US",

@@ -43,7 +43,7 @@ export default function ResumePage() {
           </button>
 
           <a
-            href="/resume.pdf"
+            href="/Sahal_Muhammed_IT_Software_Engineer.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-bg border border-dot font-mono text-xs text-text hover:text-accent-blue hover:border-accent-blue/40 transition-colors"
@@ -54,8 +54,8 @@ export default function ResumePage() {
           </a>
 
           <a
-            href="/resume.pdf"
-            download="resume.pdf"
+            href="/Sahal_Muhammed_IT_Software_Engineer.pdf"
+            download="Sahal_Muhammed_IT_Software_Engineer.pdf"
             className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-accent-blue text-white font-mono text-xs font-medium hover:bg-accent-blue/90 transition-colors shadow-sm"
             title="Download PDF version"
           >
@@ -75,7 +75,7 @@ export default function ResumePage() {
                 Sahal Muhammed C N
               </h1>
               <p className="font-mono text-base sm:text-lg text-accent-blue font-semibold mt-1 print:text-blue-600">
-                Flutter Developer | Mobile Application Developer
+                Software Engineer | Full-Stack &amp; Mobile Developer | Technical Support
               </p>
             </div>
 
@@ -111,7 +111,7 @@ export default function ResumePage() {
 
             <div className="flex items-center gap-2">
               <MapPin size={14} className="text-accent-blue print:text-blue-600 shrink-0" />
-              <span>Calicut, Kerala, India (Open to Relocate)</span>
+              <span>Calicut, Kerala 673028, India (Open to Relocate)</span>
             </div>
 
             <div className="flex items-center gap-2">
@@ -138,8 +138,6 @@ export default function ResumePage() {
               </a>
             </div>
           </div>
-
-
         </header>
 
         {/* Profile Summary */}
@@ -148,11 +146,13 @@ export default function ResumePage() {
             Profile Summary
           </h2>
           <p className="font-body text-sm sm:text-base text-muted print:text-gray-800 leading-relaxed text-justify">
-            Flutter Developer with hands-on experience building and shipping production mobile applications
-            using Flutter and Dart. Contributed to live apps on Google Play and the App Store, including products
-            with 10K+ downloads, and an international multi-service ride and logistics platform. Skilled in
-            Figma-to-Flutter UI implementation, REST API integration, BLoC state management and DDD architecture,
-            with real-time features, push notifications and payment gateways (AZUL, PayPal, Razorpay).
+            Software developer with over a year of experience (including an internship) shipping production mobile and
+            full-stack applications for international clients in the Dominican Republic and Saudi Arabia. Strong in
+            Flutter, Dart, REST APIs, Firebase and Next.js/Supabase, with hands-on production support: debugging live
+            issues, reading crash logs, and fixing payment and integration problems. Comfortable using AI-assisted
+            development tools to deliver working features quickly and learn new stacks fast.
+          </p>
+          <p className="font-body text-sm sm:text-base text-muted print:text-gray-800 leading-relaxed mt-2">
             Currently based in Calicut, Kerala. Open to relocating.
           </p>
         </section>
@@ -172,7 +172,7 @@ export default function ResumePage() {
                     Associate Software Engineer
                   </h3>
                   <div className="font-mono text-xs sm:text-sm text-accent-blue font-semibold print:text-blue-700">
-                    Lilac Infotech · Calicut, Kerala, India
+                    Lilac Infotech | Calicut, Kerala, India
                   </div>
                 </div>
                 <span className="font-mono text-xs text-muted print:text-gray-600 whitespace-nowrap">
@@ -180,15 +180,15 @@ export default function ResumePage() {
                 </span>
               </div>
               <p className="font-body text-xs sm:text-sm text-muted print:text-gray-600 italic">
-                Software company delivering Flutter mobile applications for international clients.
+                Software company delivering mobile applications for international clients.
               </p>
               <ul className="list-disc list-outside pl-4 space-y-1.5 font-body text-xs sm:text-sm text-muted print:text-gray-800 leading-relaxed">
-                <li>Build and maintain features across multiple production Flutter applications for international clients.</li>
+                <li>Assigned ownership of individual client apps, taking over codebases from previous developers and continuing feature work, fixes and releases.</li>
                 <li>Convert Figma designs into Flutter UI, integrate REST APIs and manage state with BLoC in a DDD-based codebase.</li>
                 <li>Integrated Pusher for real-time events, Agora for audio/video calling, and AZUL and PayPal payment flows.</li>
                 <li>Migrated push notifications from OneSignal to Firebase Cloud Messaging for a live app with 10K+ downloads.</li>
-                <li>Refactored UI and business logic, diagnosed production exceptions with Firebase Crashlytics and improved runtime performance.</li>
-                <li>Worked with team leads and backend engineers to deliver feature updates.</li>
+                <li>Diagnosed production exceptions with Firebase Crashlytics, fixed bugs, refactored UI and business logic, and improved runtime performance.</li>
+                <li>Worked with team leads and backend engineers to deliver feature updates and resolve application issues.</li>
               </ul>
             </div>
 
@@ -200,7 +200,7 @@ export default function ResumePage() {
                     Flutter Developer Intern
                   </h3>
                   <div className="font-mono text-xs sm:text-sm text-accent-blue font-semibold print:text-blue-700">
-                    Tomercon Developers
+                    Tomercon Developers | Calicut, Kerala, India
                   </div>
                 </div>
                 <span className="font-mono text-xs text-muted print:text-gray-600 whitespace-nowrap">
@@ -221,7 +221,7 @@ export default function ResumePage() {
                     Flutter Developer Trainee
                   </h3>
                   <div className="font-mono text-xs sm:text-sm text-accent-blue font-semibold print:text-blue-700">
-                    Haris & Co. Academy (HACA)
+                    Haris &amp; Co. Academy (HACA) | Calicut, Kerala, India
                   </div>
                 </div>
                 <span className="font-mono text-xs text-muted print:text-gray-600 whitespace-nowrap">
@@ -261,6 +261,27 @@ export default function ResumePage() {
                 <li>Building the branch-side POS app for a Saudi client; the customer app is developed separately by another developer.</li>
                 <li>Fully localized in English (LTR) and Arabic (RTL), including layout mirroring.</li>
                 <li>Features: receive and take orders, update order status, and print bills on thermal printers with an on-screen bill preview.</li>
+                <li>Wrote unit tests and Patrol end-to-end tests for the app.</li>
+              </ul>
+            </div>
+
+            {/* Solo Gadget Mart */}
+            <div className="space-y-1.5 pt-2 border-t border-dot/60">
+              <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+                <div>
+                  <span className="font-display font-bold text-sm sm:text-base text-text print:text-gray-900">
+                    Solo Gadget Mart – Full-Stack E-commerce Platform
+                  </span>{" "}
+                  <span className="font-mono text-xs text-muted">
+                    | Personal project
+                  </span>
+                </div>
+                <span className="font-mono text-xs text-muted print:text-gray-600">
+                  Next.js, Supabase, Razorpay, WebSockets
+                </span>
+              </div>
+              <ul className="list-disc list-outside pl-4 space-y-1 font-body text-xs sm:text-sm text-muted print:text-gray-800 leading-relaxed">
+                <li>Built a full-stack store with an admin dashboard, WebSocket-based order alerts, shared cart state and Razorpay checkout.</li>
               </ul>
             </div>
 
@@ -269,10 +290,10 @@ export default function ResumePage() {
               <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
                 <div>
                   <span className="font-display font-bold text-sm sm:text-base text-text print:text-gray-900">
-                    D-Libre – Multi-Service Mobility & Logistics (Dominican Republic)
+                    D-Libre – Multi-Service Mobility &amp; Logistics (Dominican Republic)
                   </span>{" "}
                   <span className="font-mono text-xs text-emerald-500 font-semibold">
-                    | Live on Google Play & App Store
+                    | Live on Google Play &amp; App Store
                   </span>
                 </div>
                 <span className="font-mono text-xs text-muted print:text-gray-600">
@@ -322,7 +343,7 @@ export default function ResumePage() {
                 </span>
               </div>
               <ul className="list-disc list-outside pl-4 space-y-1 font-body text-xs sm:text-sm text-muted print:text-gray-800 leading-relaxed">
-                <li>Added FCM push notifications and Skeletonizer shimmer loading states to improve perceived performance.</li>
+                <li>Added FCM push notifications and shimmer loading states to improve perceived performance.</li>
                 <li>Fixed payment verification edge cases by redesigning API response handling.</li>
               </ul>
             </div>
@@ -332,7 +353,7 @@ export default function ResumePage() {
               <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
                 <div>
                   <span className="font-display font-bold text-sm sm:text-base text-text print:text-gray-900">
-                    Foodmine – Food & Grocery Delivery Product
+                    Foodmine – Food &amp; Grocery Delivery Product
                   </span>{" "}
                   <span className="font-mono text-xs text-muted">
                     | 3 apps: Customer, Vendor, Delivery Partner
@@ -359,7 +380,7 @@ export default function ResumePage() {
                   </span>
                 </div>
                 <span className="font-mono text-xs text-muted print:text-gray-600">
-                  Flutter, Agora WebRTC, Audio & Video
+                  Flutter, Agora WebRTC, Audio &amp; Video
                 </span>
               </div>
               <ul className="list-disc list-outside pl-4 space-y-1 font-body text-xs sm:text-sm text-muted print:text-gray-800 leading-relaxed">
@@ -367,18 +388,23 @@ export default function ResumePage() {
               </ul>
             </div>
 
-            {/* Personal Projects */}
+            {/* Lume Jewellery */}
             <div className="space-y-1.5 pt-2 border-t border-dot/60">
               <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
-                <span className="font-display font-bold text-sm sm:text-base text-text print:text-gray-900">
-                  Personal Projects | Solo Gadget Mart & Lume Jewellery
-                </span>
+                <div>
+                  <span className="font-display font-bold text-sm sm:text-base text-text print:text-gray-900">
+                    Lume Jewellery – E-commerce Web App
+                  </span>{" "}
+                  <span className="font-mono text-xs text-muted">
+                    | Personal project
+                  </span>
+                </div>
                 <span className="font-mono text-xs text-muted print:text-gray-600">
-                  Next.js, Supabase, Flutter Web, Firebase, Razorpay
+                  Flutter Web, Firebase, Provider, Razorpay
                 </span>
               </div>
               <ul className="list-disc list-outside pl-4 space-y-1 font-body text-xs sm:text-sm text-muted print:text-gray-800 leading-relaxed">
-                <li>Built full-stack and Flutter Web e-commerce platforms with admin dashboard, real-time order alerts and payment checkout.</li>
+                <li>Built a checkout flow with Firestore-based inventory transaction handling.</li>
               </ul>
             </div>
           </div>
@@ -392,36 +418,40 @@ export default function ResumePage() {
 
           <div className="space-y-2 text-xs sm:text-sm font-body leading-relaxed text-muted print:text-gray-800">
             <div>
-              <strong className="text-text print:text-gray-900 font-mono">Mobile:</strong>{" "}
-              Flutter, Dart, Figma-to-Flutter UI, iOS & Android
+              <strong className="text-text print:text-gray-900 font-mono">Languages &amp; Frameworks:</strong>{" "}
+              Dart, JavaScript, HTML, CSS; Flutter, Next.js
             </div>
             <div>
-              <strong className="text-text print:text-gray-900 font-mono">State Management:</strong>{" "}
-              BLoC, Provider, Riverpod
+              <strong className="text-text print:text-gray-900 font-mono">Backend &amp; Data:</strong>{" "}
+              REST APIs, JSON, Firebase (Auth, Firestore, FCM), Supabase
             </div>
             <div>
-              <strong className="text-text print:text-gray-900 font-mono">Architecture:</strong>{" "}
-              DDD (Domain-Driven Design), Clean Architecture, Reusable UI Patterns, Repository Pattern
+              <strong className="text-text print:text-gray-900 font-mono">Architecture &amp; State:</strong>{" "}
+              BLoC, Provider, Riverpod, DDD, Clean Architecture
             </div>
             <div>
-              <strong className="text-text print:text-gray-900 font-mono">APIs & Services:</strong>{" "}
-              REST APIs, JSON, Firebase Auth, Cloud Firestore, Firebase Cloud Messaging (FCM)
+              <strong className="text-text print:text-gray-900 font-mono">Integrations:</strong>{" "}
+              Pusher (WebSockets), Agora SDK, AZUL, PayPal, Razorpay
             </div>
             <div>
-              <strong className="text-text print:text-gray-900 font-mono">Real-Time & SDKs:</strong>{" "}
-              Pusher (WebSockets), Agora SDK (Audio & Video)
+              <strong className="text-text print:text-gray-900 font-mono">Testing:</strong>{" "}
+              Flutter unit testing, Patrol end-to-end testing
             </div>
             <div>
-              <strong className="text-text print:text-gray-900 font-mono">Payments:</strong>{" "}
-              AZUL Gateway, PayPal, Razorpay
+              <strong className="text-text print:text-gray-900 font-mono">Troubleshooting &amp; Support:</strong>{" "}
+              Production debugging, root-cause analysis, Firebase Crashlytics, API testing (Postman), bug fixing across client apps
             </div>
             <div>
-              <strong className="text-text print:text-gray-900 font-mono">Mobile Features:</strong>{" "}
-              Localization (English LTR / Arabic RTL), Deep Linking, Background Location Tracking, Thermal Printer Integration, Dynamic PDF Generation/Sharing, Skeletonizer Shimmer, Firebase Crashlytics
+              <strong className="text-text print:text-gray-900 font-mono">AI-Assisted Development:</strong>{" "}
+              Google Antigravity, Claude and Codex in VS Code for rapid prototyping and feature delivery; MCP (Model Context Protocol) with Figma and Postman; built a Laravel project with AI assistance
             </div>
             <div>
-              <strong className="text-text print:text-gray-900 font-mono">Tools:</strong>{" "}
-              Git, GitHub, Postman, CI/CD collaboration, VS Code, Android Studio
+              <strong className="text-text print:text-gray-900 font-mono">Tools &amp; Workflow:</strong>{" "}
+              Git, GitHub (branching, pull requests, GitHub Actions for CI/CD), Postman, VS Code, Android Studio
+            </div>
+            <div>
+              <strong className="text-text print:text-gray-900 font-mono">Features:</strong>{" "}
+              Localization (English / Arabic RTL), Deep Linking, Background Location Tracking, PDF Generation/Sharing
             </div>
           </div>
         </section>
@@ -436,7 +466,7 @@ export default function ResumePage() {
               <strong className="font-display font-bold text-text print:text-gray-900">
                 Bachelor of Commerce (B.Com), Computer Applications
               </strong>{" "}
-              <span className="text-muted print:text-gray-600">| University of Calicut, India</span>
+              <span className="text-muted print:text-gray-600">| University of Calicut · Calicut, Kerala, India</span>
             </div>
             <span className="font-mono text-muted print:text-gray-600">
               Aug 2020 – Jun 2024
@@ -465,7 +495,7 @@ export default function ResumePage() {
       {/* Floating Bottom Download Bar on Mobile (Hidden in print) */}
       <div className="sm:hidden fixed bottom-4 left-4 right-4 z-40 bg-card/95 backdrop-blur-md border border-dot p-3 rounded-xl shadow-lg flex items-center justify-between gap-2 print:hidden">
         <a
-          href="/resume.pdf"
+          href="/Sahal_Muhammed_IT_Software_Engineer.pdf"
           target="_blank"
           rel="noopener noreferrer"
           className="flex-1 py-2 text-center rounded-lg bg-accent-blue text-white font-mono text-xs font-medium flex items-center justify-center gap-1.5"
@@ -473,8 +503,8 @@ export default function ResumePage() {
           <span>View PDF</span>
         </a>
         <a
-          href="/resume.pdf"
-          download="resume.pdf"
+          href="/Sahal_Muhammed_IT_Software_Engineer.pdf"
+          download="Sahal_Muhammed_IT_Software_Engineer.pdf"
           className="flex-1 py-2 text-center rounded-lg bg-bg border border-dot text-text font-mono text-xs flex items-center justify-center gap-1.5"
         >
           <span>Download PDF</span>

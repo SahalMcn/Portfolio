@@ -1,62 +1,70 @@
 const categories = [
   {
-    label: "// Mobile Development",
-    skills: ["Flutter", "Dart", "Figma-to-Flutter UI", "iOS & Android"],
+    label: "// Languages & Frameworks",
+    skills: ["Dart", "JavaScript", "HTML", "CSS", "Flutter", "Next.js"],
   },
   {
-    label: "// State Management",
-    skills: ["BLoC", "Provider", "Riverpod"],
-  },
-  {
-    label: "// Architecture & Design Patterns",
-    skills: [
-      "Domain-Driven Design (DDD)",
-      "Clean Architecture",
-      "Reusable UI Patterns",
-      "Repository Pattern",
-    ],
-  },
-  {
-    label: "// Backend, APIs & Real-Time",
+    label: "// Backend & Data",
     skills: [
       "REST APIs",
       "JSON",
-      "Pusher (WebSockets)",
-      "Agora SDK (Video & Audio)",
-      "Firebase Cloud Messaging (FCM)",
       "Firebase Auth",
       "Cloud Firestore",
+      "Firebase Cloud Messaging (FCM)",
+      "Supabase",
     ],
   },
   {
-    label: "// Payment Gateways",
+    label: "// Architecture & State",
     skills: [
+      "BLoC",
+      "Provider",
+      "Riverpod",
+      "Domain-Driven Design (DDD)",
+      "Clean Architecture",
+    ],
+  },
+  {
+    label: "// Integrations & Payments",
+    skills: [
+      "Pusher (WebSockets)",
+      "Agora SDK (Video & Audio)",
       "AZUL Gateway",
       "PayPal",
       "Razorpay",
     ],
   },
   {
-    label: "// Mobile Features & Integrations",
+    label: "// Testing, Troubleshooting & Support",
+    skills: [
+      "Flutter Unit Testing",
+      "Patrol End-to-End Testing",
+      "Production Debugging",
+      "Root-Cause Analysis",
+      "Firebase Crashlytics",
+      "API Testing (Postman)",
+    ],
+  },
+  {
+    label: "// AI-Assisted Development",
+    skills: [
+      "Google Antigravity",
+      "Claude & Codex in VS Code",
+      "MCP (Figma & Postman)",
+      "Rapid Prototyping",
+    ],
+  },
+  {
+    label: "// Mobile Features & Tools",
     skills: [
       "Localization (English LTR / Arabic RTL)",
       "Thermal Printer Integration",
       "Deep Linking",
       "Background Location Tracking",
-      "Dynamic PDF Generation/Sharing",
-      "Skeletonizer Shimmer",
-      "Firebase Crashlytics",
-    ],
-  },
-  {
-    label: "// Tools & Workflow",
-    skills: [
-      "Git",
-      "GitHub",
-      "Postman",
-      "CI/CD Collaboration",
-      "VS Code",
-      "Android Studio",
+      "PDF Generation/Sharing",
+      "Git & GitHub",
+      "GitHub Actions (CI/CD)",
+      "VS Code & Android Studio",
     ],
   },
 ];

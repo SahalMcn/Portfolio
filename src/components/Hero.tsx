@@ -61,7 +61,7 @@ export default function Hero() {
           <div className="space-y-4">
             <div className="flex flex-wrap items-center gap-2">
               <span className="font-mono text-sm text-accent-blue tracking-wider uppercase font-semibold">
-                Flutter Developer · Mobile Application Developer
+                Software Engineer · Full-Stack &amp; Mobile Developer
               </span>
               <span className="font-mono text-xs px-2.5 py-0.5 rounded-full bg-accent-blue/10 border border-accent-blue/30 text-accent-blue">
                 Open to Relocate
@@ -109,15 +109,15 @@ export default function Hero() {
           </div>
 
           <p className="font-body text-base md:text-lg text-muted max-w-xl leading-relaxed">
-            Hands-on mobile engineer shipping production Flutter apps to Google Play and the App Store with 10K+ downloads.
-            Experienced in BLoC, Domain-Driven Design (DDD), Pusher real-time WebSockets, Agora RTC audio/video streaming,
-            and international payment gateways (AZUL, PayPal, Razorpay).
+            Software developer with over a year of experience shipping production mobile and full-stack
+            applications for international clients in the Dominican Republic and Saudi Arabia. Strong in Flutter,
+            Dart, REST APIs, Firebase, and Next.js/Supabase, with hands-on production debugging and support.
           </p>
 
           <div className="flex flex-wrap items-center gap-3 pt-2">
             {/* Direct PDF View (Opens native PDF in new tab) */}
             <a
-              href="/resume.pdf"
+              href="/Sahal_Muhammed_IT_Software_Engineer.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-7 py-3 bg-accent-blue text-white font-body font-medium rounded-lg hover:bg-accent-blue/90 transition-all shadow-sm hover:shadow focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-bg focus-visible:ring-accent-blue"
